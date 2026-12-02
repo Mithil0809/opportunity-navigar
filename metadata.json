@@ -1,0 +1,6 @@
+{
+  "name": "Disha — Thriving Centre Opportunity & Next-Step Navigator",
+  "description": "Mobile-first, offline-capable, privacy-first opportunity & next-step navigator for Dream a Dream Thriving Centre facilitators and youth in Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
